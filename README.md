@@ -2,11 +2,11 @@
 
 `danilo@tivat:~$ whoami`
 
-## Junior Full-Stack Developer · Cybersecurity & Software Development
+## Cybersecurity-Focused Junior Developer · Full-Stack · Linux · Cloud
 
-I am a high-school student at **JU SMŠ “Mladost”** in Tivat, Montenegro, specialising in web and mobile application development. I build practical foundations in web development, Android, Linux, databases and cybersecurity.
+I am a high-school student at **JU SMŠ “Mladost”** in Tivat, Montenegro, specialising in web and mobile application development. I turn ideas into secure, practical tech through full-stack development, ethical hacking, Linux and cloud fundamentals.
 
-I learn best by making things, working with people and solving problems under real constraints. I am currently looking for junior developer opportunities, internships, open-source contributions and mentorship.
+I learn best by making things, working with people and solving problems under real constraints. I am currently looking for junior developer and cybersecurity opportunities, internships, open-source contributions and mentorship.
 
 [Portfolio](https://yugobond.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/danilo-milasevic) · [Email](mailto:danilo.milasevic.business@gmail.com)
 
@@ -26,8 +26,10 @@ I learn best by making things, working with people and solving problems under re
 
 - **1st place** — Tivat Inovira: Mladost Hackathon 2025, with Stevan Vidović
 - **1st place** — Tivat Inovira: Mladost Hackathon 2024
-- **4th place** — National programming/Web Challenge competition, 2026
-- **5th place** — National Hackathon, 2024
+- **3rd place** — YSBE Net Social Impact Hackathon (Erasmus+, online, 8 countries), October 2026
+- **4th place** — National Web Challenge, 2026
+- **5th place** — Safe Hack, 2024
+
 
 ## Selected work
 
@@ -35,23 +37,28 @@ I learn best by making things, working with people and solving problems under re
 
 Co-created the official website of [Youth Center Tivat](https://www.omladinskicentartivat.me) with student teammates under teacher mentorship. The project involved web development, content organisation, visual presentation and teamwork for a real local organisation.
 
-### Tivat Inovira — Mladost Hackathon 2025
 
-Worked with Stevan Vidović on an innovation-focused solution, contributing to the concept, design, implementation and presentation. The team placed first.
+### NetLens
+
+https://netlens-me.web.app
+
 
 ## Technical toolkit
 
 **Programming**  
-C · C++ · HTML5 · CSS3 · JavaScript · PHP · Java · Kotlin · XML
+Python · Bash · JavaScript · PHP · Java · Kotlin · C · C++ · HTML5 · CSS3 · XML
 
 **Web, mobile and databases**  
 Responsive design · Android Studio · MySQL · SQL · WordPress · software testing fundamentals
 
 **Tools and systems**  
-Git · GitHub · VS Code · Figma · Linux · Ubuntu · Kali Linux · Parrot OS · SSH
+Git · GitHub · Docker · n8n · VS Code · Figma · Linux · Ubuntu · Kali Linux · Parrot OS · SSH · CLI
 
-**Cybersecurity foundations**  
-Linux administration · network security foundations · ethical hacking foundations · threats and vulnerabilities · security best practices
+**Cybersecurity**  
+Penetration testing · vulnerability assessment · incident response · threat modeling · SIEM · IDS · Wireshark · NIST frameworks · network security · application security · encryption · risk management
+
+**Cloud (AWS)**  
+EC2 · S3 · VPC · IAM · CloudWatch · cloud security fundamentals
 
 ## Experience
 
@@ -73,11 +80,13 @@ Linux administration · network security foundations · ethical hacking foundati
 
 ## Leadership and community
 
+- **Young European Ambassador — WeBalkans / EU in the Western Balkans:** turning youth exchanges into practical local action.
 - **Youth Ambassador — Youth Center Tivat:** co-created the organisation’s official website and contribute to youth interviews, event coverage and local digital communication.
 - **Coordinator — IFF Porto Montenegro:** coordinated event activity and communication in a public-facing environment.
 - Volunteer with **Youth Team Tivat** and **NGO Our Action**.
 - Participated in community events including Wind Fest, Split Marathon, Boka Marathon and IFF Porto Montenegro.
 - Organised an inter-school volleyball match between SMŠ “Mladost” and KnightsBridge.
+- Beyond tech: chess (Šahovski klub Mimoza), percussion (GPD Tivat).
 
 ## Education and certificates
 
@@ -88,6 +97,7 @@ High School Diploma in progress · Electrical Engineering / Web and Mobile Appli
 
 - Google Cybersecurity Professional Certificate — Google/Coursera, 2026
 - Ethical Hacking Essentials — EC-Council/Coursera, 2026
+- AWS Knowledge: Cloud Essentials (training badge) — AWS Training, 2026
 - Introduction to Android Mobile Application Development — Meta/Coursera, 2026
 - Version Control — Meta/Coursera, 2026
 - Programming Fundamentals in Kotlin — Meta/Coursera, 2026
@@ -96,13 +106,13 @@ High School Diploma in progress · Electrical Engineering / Web and Mobile Appli
 
 ## What I am looking for
 
+- Junior cybersecurity, SOC or security-focused internships
 - Junior web or full-stack developer roles
 - Android and mobile development opportunities
-- Internships and student technology programmes
+- Cloud security learning opportunities
 - Open-source contributions
-- Cybersecurity learning opportunities
 - Mentorship and international collaboration
 
 ---
 
-`Last updated: October 2026`
+`Last updated: December 2026`
